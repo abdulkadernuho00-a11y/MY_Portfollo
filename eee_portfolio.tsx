@@ -153,7 +153,7 @@ export default function Portfolio() {
           </div>
 
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 text-white">MD Abdul Kader Nuho</h1>
-          <p className="text-2xl md:text-3xl text-blue-400 mb-3 font-semibold">Electrical & Electronic Engineering</p>
+          <p className="text-2xl md:text-3xl text-blue-400 mb-3 font-semibold">Electronic Engineering</p>
           <p className="text-lg text-slate-400 mb-8">2nd Year Student | Lakshmipur Polytechnic Institute</p>
           
           <div className="flex flex-wrap justify-center gap-3 mb-10">
